@@ -1,0 +1,6 @@
+Redirect 302 /testredirect http://localhost:8888/GastroGo/home.php
+
+RewriteEngine On
+
+# This rule will map URLs like /restaurant_the_gourmet_kitchen.php to restaurant.php
+RewriteRule ^restaurant_([a-zA-Z0-9_-]+)\.php$ restaurant.php?name=$1 [L]
